@@ -1,13 +1,13 @@
 # Rapport du robot de collecte
 
-*Mis à jour automatiquement toutes les 6 h — dernière mise à jour le 28/11 à 21 h 34 (heure de Paris).*
+*Mis à jour automatiquement toutes les 6 h — dernière mise à jour le 29/11 à 08 h 56 (heure de Paris).*
 
 🟢 **Tout va bien** : le dernier passage s'est terminé sans erreur.
 
 | | |
 |---|---|
-| Dernier passage complet | 27/11 à 23 h 37 (il y a 22 h) |
-| Dernière activité | 27/11 à 23 h 37 (il y a 22 h) |
+| Dernier passage complet | 28/11 à 22 h 32 (il y a 10 h) |
+| Dernière activité | 28/11 à 22 h 32 (il y a 10 h) |
 | Passage en cours | terminé — 2 collectivité(s) traitée(s) |
 | Erreurs récentes | 0 |
 
@@ -15,7 +15,7 @@
 
 | Collectivité | Documents trouvés | Nouveaux au dernier passage | Pages lues | Liens inaccessibles | Volume |
 |---|---:|---:|---:|---:|---:|
-| metropole-amp | 787 | 1 | 862 | 462 | 2167 Mo |
-| salon-de-provence | 844 | 26 | 68 | 16 | 898 Mo |
+| metropole-amp | 787 | 0 | 862 | 462 | 2167 Mo |
+| salon-de-provence | 844 | 0 | 68 | 16 | 898 Mo |
 
 *« Liens inaccessibles » : adresses que le robot n'a pas pu ouvrir (page supprimée, site lent…). Ce n'est pas une panne du robot.*
