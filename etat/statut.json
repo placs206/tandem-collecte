@@ -1,22 +1,16 @@
 {
  "passage_en_cours": {
-  "id": "2026-11-29T21:17:27.110846+00:00",
-  "termine": true,
-  "collectivites_terminees": [
-   "metropole-amp",
-   "salon-de-provence"
-  ]
+  "id": "2026-12-01T03:51:57.452958+00:00",
+  "termine": false,
+  "collectivites_terminees": []
  },
  "dernier_passage_complet": "2026-11-29T21:57:48.901335+00:00",
- "derniere_observation": "2026-11-29T21:57:45.427446+00:00",
- "derniere_execution": "2026-11-29T21:17:27.110846+00:00",
+ "derniere_observation": "2026-12-01T04:01:59.475831+00:00",
+ "derniere_execution": "2026-12-01T03:51:57.452958+00:00",
  "derniere_erreur": null,
  "erreurs": [],
- "tentatives": {
-  "salon-de-provence": 1,
-  "metropole-amp": 1
- },
- "executions": 35,
+ "tentatives": {},
+ "executions": 36,
  "note": "Initialisé à la main d'après le dernier passage planifié réussi (run 40634673640). Mis à jour ensuite par run_collecte.py --cycle.",
  "derniere_reussite_id": "2026-11-29T21:17:27.110846+00:00",
  "qualite": {
