@@ -2,14 +2,18 @@
  "passage_en_cours": {
   "id": "2026-12-20T17:46:21.707553+00:00",
   "termine": false,
-  "collectivites_terminees": []
+  "collectivites_terminees": [
+   "salon-de-provence"
+  ]
  },
  "dernier_passage_complet": "2026-12-19T18:27:21.083338+00:00",
- "derniere_observation": "2026-12-20T18:06:24.249221+00:00",
+ "derniere_observation": "2026-12-20T18:08:10.931314+00:00",
  "derniere_execution": "2026-12-20T17:46:21.707553+00:00",
  "derniere_erreur": null,
  "erreurs": [],
- "tentatives": {},
+ "tentatives": {
+  "salon-de-provence": 1
+ },
  "executions": 54,
  "note": "Initialisé à la main d'après le dernier passage planifié réussi (run 40634673640). Mis à jour ensuite par run_collecte.py --cycle.",
  "derniere_reussite_id": "2026-12-19T17:38:19.596206+00:00",
