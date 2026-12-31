@@ -1,13 +1,13 @@
 # Rapport du robot de collecte
 
-*Mis à jour automatiquement toutes les 6 h — dernière mise à jour le 31/12 à 08 h 20 (heure de Paris).*
+*Mis à jour automatiquement toutes les 6 h — dernière mise à jour le 31/12 à 21 h 13 (heure de Paris).*
 
 🟢 **Tout va bien** : le dernier passage s'est terminé sans erreur.
 
 | | |
 |---|---|
-| Dernier passage complet | 30/12 à 21 h 56 (il y a 10 h) |
-| Dernière activité | 30/12 à 21 h 56 (il y a 10 h) |
+| Dernier passage complet | 30/12 à 21 h 56 (il y a 23 h) |
+| Dernière activité | 30/12 à 21 h 56 (il y a 23 h) |
 | Passage en cours | terminé — 2 collectivité(s) traitée(s) |
 | Erreurs récentes | 0 |
 
