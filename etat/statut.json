@@ -3,16 +3,18 @@
   "id": "2027-01-01T20:52:21.821385+00:00",
   "termine": false,
   "collectivites_terminees": [
+   "metropole-amp",
    "salon-de-provence"
   ]
  },
  "dernier_passage_complet": "2026-12-31T21:10:25.156889+00:00",
- "derniere_observation": "2027-01-01T21:31:01.507274+00:00",
+ "derniere_observation": "2027-01-01T21:31:05.904099+00:00",
  "derniere_execution": "2027-01-01T20:52:21.821385+00:00",
  "derniere_erreur": null,
  "erreurs": [],
  "tentatives": {
-  "salon-de-provence": 1
+  "salon-de-provence": 1,
+  "metropole-amp": 1
  },
  "executions": 66,
  "note": "Initialisé à la main d'après le dernier passage planifié réussi (run 40634673640). Mis à jour ensuite par run_collecte.py --cycle.",
